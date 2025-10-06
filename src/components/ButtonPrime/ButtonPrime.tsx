@@ -1,7 +1,4 @@
 import React from "react";
-import "primereact/resources/themes/lara-light-blue/theme.css";
-import "primeicons/primeicons.css";
-import "primeflex/primeflex.css";
 import { Button } from "primereact/button";
 import "./ButtonPrime.css";
 
@@ -20,13 +17,15 @@ const ButtonPrime: React.FC<ButtonPrimeProps> = ({
   ...rest
 }) => {
   return (
-    <Button
-      onClick={onClick}
-      label={label}
-      rounded={isRound}
-      disabled={isDisabled}
-      {...rest}
-    />
+    <PrimeReactProvider>
+      <Button
+        onClick={onClick}
+        label={label}
+        rounded={isRound}
+        disabled={isDisabled}
+        {...rest}
+      />
+    </PrimeReactProvider>
   );
 };
 
