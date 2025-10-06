@@ -6,8 +6,8 @@ export interface ButtonProps {
   onClick?: () => void;
 }
 
-const Button = (props: ButtonProps) => {
+const MyButtons = (props: ButtonProps) => {
   return <button onClick={props.onClick}>{props.label}</button>;
 };
 
-export default Button;
+export default MyButtons;
